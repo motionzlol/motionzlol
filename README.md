@@ -2,6 +2,10 @@
   <h1>max</h1>
   <p><b>Rust developer</b> · Northamptonshire, England</p>
   <img src="https://skillicons.dev/icons?i=rust,py,js,git,github,apple" alt="Rust, Python, JavaScript, Git, GitHub, macOS" />
+  <p>
+    <a href="https://wttr.in/Northampton"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwttr.in%2FNorthampton%3Fformat%3Dj1&query=%24.current_condition%5B0%5D.temp_C&label=Northamptonshire&suffix=%C2%B0C&style=for-the-badge&color=1c1c1e&labelColor=ff375f" alt="Current temperature in Northamptonshire" /></a>
+    <a href="https://wttr.in/Northampton"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwttr.in%2FNorthampton%3Fformat%3Dj1&query=%24.current_condition%5B0%5D.weatherDesc%5B0%5D.value&label=weather&style=for-the-badge&color=1c1c1e" alt="Current weather in Northamptonshire" /></a>
+  </p>
 </div>
 
 ---
@@ -21,7 +25,7 @@ Word-by-word lyrics on the MacBook Touch Bar.
 | **What it does** | Shows the current song and lights up each lyric word as it's sung |
 | **Music apps** | Spotify, Apple Music, anything that reports to macOS Now Playing |
 | **Built with** | Rust, zero third-party crates, raw Objective-C runtime calls |
-| **Runs on** | Intel Touch Bar MacBooks |
+| **Runs on** | Intel and Apple Silicon Touch Bar MacBooks |
 | **Lyrics** | lrc.red first, LRCLIB fallback |
 
 <div align="center">
@@ -39,6 +43,14 @@ Word-by-word lyrics on the MacBook Touch Bar.
 ### How I work
 
 Zero dependencies when I can manage it, platform code done properly instead of hidden behind wrappers, and software that feels quick while actually being quick. Startup, latency, motion and rounded corners all count. Most of my time goes into performance work and low-level tinkering.
+
+### Stats
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=motionzlol&theme=default" width="48%" alt="GitHub profile summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=motionzlol&theme=default" width="25%" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=motionzlol&theme=default" width="25%" alt="Top languages by commit" />
+</div>
 
 <div align="center">
   <sub>Northamptonshire, England</sub>
