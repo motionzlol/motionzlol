@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="max — i build fast apps in rust">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="260" rx="38"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#131318"/>
+      <stop offset="1" stop-color="#08080b"/>
+    </linearGradient>
+    <radialGradient id="gPink" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff375f" stop-opacity="0.75"/><stop offset="1" stop-color="#ff375f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gViolet" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.7"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gAmber" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff9f0a" stop-opacity="0.5"/><stop offset="1" stop-color="#ff9f0a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gBlue" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#0a84ff" stop-opacity="0.45"/><stop offset="1" stop-color="#0a84ff" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="56"/></filter>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6b8b"/>
+      <stop offset="0.55" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd9e1"/>
+    </linearGradient>
+    <clipPath id="tc0"><rect x="66" y="179" width="0" height="35">
+        <animate attributeName="width" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.004;0.007;0.011;0.014;0.018;0.022;0.025;0.029;0.032;0.036;0.04;0.043;0.047;0.05;0.054;0.058;0.061;0.065;0.068;0.072;0.076;0.079;0.083;0.086;0.09;0.287;1"
+          values="0;13.846;27.692;41.538;55.384;69.23;83.076;96.922;110.768;124.614;138.46;152.306;166.152;179.998;193.844;207.69;221.536;235.382;249.228;263.074;276.92;290.766;304.612;318.458;332.304;346.15;0;0"/>
+      </rect></clipPath><clipPath id="tc1"><rect x="66" y="179" width="0" height="35">
+        <animate attributeName="width" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.333;0.336;0.34;0.343;0.346;0.349;0.352;0.355;0.358;0.361;0.364;0.367;0.371;0.374;0.377;0.38;0.383;0.386;0.389;0.392;0.395;0.399;0.402;0.405;0.408;0.411;0.414;0.417;0.42;0.423;0.62;1"
+          values="0;0;13.846;27.692;41.538;55.384;69.23;83.076;96.922;110.768;124.614;138.46;152.306;166.152;179.998;193.844;207.69;221.536;235.382;249.228;263.074;276.92;290.766;304.612;318.458;332.304;346.15;359.996;373.842;387.688;401.534;0;0"/>
+      </rect></clipPath><clipPath id="tc2"><rect x="66" y="179" width="0" height="35">
+        <animate attributeName="width" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.667;0.671;0.676;0.68;0.685;0.689;0.694;0.698;0.703;0.707;0.712;0.716;0.721;0.725;0.73;0.734;0.739;0.743;0.748;0.752;0.757;0.953;1"
+          values="0;0;13.846;27.692;41.538;55.384;69.23;83.076;96.922;110.768;124.614;138.46;152.306;166.152;179.998;193.844;207.69;221.536;235.382;249.228;263.074;276.92;0;0"/>
+      </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+
+    <g filter="url(#blur)">
+      <circle cx="150" cy="40" r="210" fill="url(#gPink)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 110 46; -20 18; 0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.35;0.7;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </circle>
+      <circle cx="1060" cy="240" r="230" fill="url(#gViolet)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -70 -36; 30 -10; 0 0" dur="20s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.4;0.75;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </circle>
+      <circle cx="720" cy="270" r="200" fill="url(#gAmber)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 80 -54; -40 -20; 0 0" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.3;0.65;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </circle>
+      <circle cx="960" cy="-30" r="170" fill="url(#gBlue)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -90 40; 20 20; 0 0" dur="19s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.4;0.8;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </circle>
+    </g>
+
+    <g transform="rotate(16 600 130)" opacity="0.9">
+      <rect x="-260" y="-120" width="220" height="520" fill="url(#sheen)">
+        <animateTransform attributeName="transform" type="translate" values="-300 0; 1800 0; 1800 0" dur="9s" repeatCount="indefinite" keyTimes="0;0.55;1" calcMode="spline" keySplines="0.3 0 0.2 1; 0 0 1 1"/>
+      </rect>
+    </g>
+
+    <text x="66" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="3.5" fill="#ff8fa3">RUST · FAST APPS · LOW LEVEL</text>
+    <text x="62" y="162" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="74" font-weight="700" letter-spacing="-1.5" fill="url(#nameGrad)">max</text>
+
+    <text x="66" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="23" fill="#e7e7ec" clip-path="url(#tc0)" textLength="346.15" lengthAdjust="spacingAndGlyphs">i build fast apps in rust</text><text x="66" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="23" fill="#e7e7ec" clip-path="url(#tc1)" textLength="401.534" lengthAdjust="spacingAndGlyphs">zero dependencies, on purpose</text><text x="66" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="23" fill="#e7e7ec" clip-path="url(#tc2)" textLength="276.92" lengthAdjust="spacingAndGlyphs">currently: lyricelle</text>
+    <rect x="66" y="183" width="10" height="24" rx="5" fill="#ff375f">
+        <animate attributeName="x" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.004;0.007;0.011;0.014;0.018;0.022;0.025;0.029;0.032;0.036;0.04;0.043;0.047;0.05;0.054;0.058;0.061;0.065;0.068;0.072;0.076;0.079;0.083;0.086;0.09;0.287;1" values="66;81.846;95.692;109.538;123.384;137.23;151.076;164.922;178.768;192.614;206.46;220.306;234.152;247.998;261.844;275.69;289.536;303.382;317.228;331.074;344.92;358.766;372.612;386.458;400.304;414.15;66;66"/>
+        <animate attributeName="opacity" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.093;0.112;0.131;0.149;0.168;0.187;0.205;0.224;0.243;0.261;0.287;1" values="1;0;1;0;1;0;1;0;1;0;1;0;0"/>
+      </rect><rect x="66" y="183" width="10" height="24" rx="5" fill="#ff375f">
+        <animate attributeName="x" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.333;0.336;0.34;0.343;0.346;0.349;0.352;0.355;0.358;0.361;0.364;0.367;0.371;0.374;0.377;0.38;0.383;0.386;0.389;0.392;0.395;0.399;0.402;0.405;0.408;0.411;0.414;0.417;0.42;0.423;0.62;1" values="66;66;81.846;95.692;109.538;123.384;137.23;151.076;164.922;178.768;192.614;206.46;220.306;234.152;247.998;261.844;275.69;289.536;303.382;317.228;331.074;344.92;358.766;372.612;386.458;400.304;414.15;427.996;441.842;455.688;469.534;66;66"/>
+        <animate attributeName="opacity" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.333;0.427;0.445;0.464;0.483;0.501;0.52;0.539;0.557;0.576;0.595;0.613;0.62;1" values="0;1;0;1;0;1;0;1;0;1;0;1;0;0;0"/>
+      </rect><rect x="66" y="183" width="10" height="24" rx="5" fill="#ff375f">
+        <animate attributeName="x" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.667;0.671;0.676;0.68;0.685;0.689;0.694;0.698;0.703;0.707;0.712;0.716;0.721;0.725;0.73;0.734;0.739;0.743;0.748;0.752;0.757;0.953;1" values="66;66;81.846;95.692;109.538;123.384;137.23;151.076;164.922;178.768;192.614;206.46;220.306;234.152;247.998;261.844;275.69;289.536;303.382;317.228;331.074;344.92;66;66"/>
+        <animate attributeName="opacity" calcMode="discrete" dur="15s" repeatCount="indefinite"
+          keyTimes="0;0.667;0.76;0.779;0.797;0.816;0.835;0.853;0.872;0.891;0.909;0.928;0.947;0.953;1" values="0;1;0;1;0;1;0;1;0;1;0;1;0;0;0"/>
+      </rect>
+
+    <g>
+      <rect x="977" y="166" width="12" height="16" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="16;44;24;58;30;16" dur="1.6s" begin="-0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="166;138;158;124;152;166" dur="1.6s" begin="-0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="998" y="152" width="12" height="30" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="30;72;40;86;52;30" dur="1.25s" begin="-0.17s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="152;110;142;96;130;152" dur="1.25s" begin="-0.17s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1019" y="130" width="12" height="52" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="52;96;64;110;70;52" dur="1.9s" begin="-0.34s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="130;86;118;72;112;130" dur="1.9s" begin="-0.34s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1040" y="158" width="12" height="24" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="24;58;96;44;64;24" dur="1.4s" begin="-0.51s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="158;124;86;138;118;158" dur="1.4s" begin="-0.51s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1061" y="142" width="12" height="40" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="40;86;56;102;46;40" dur="1.7s" begin="-0.68s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="142;96;126;80;136;142" dur="1.7s" begin="-0.68s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1082" y="162" width="12" height="20" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="20;52;84;60;28;20" dur="1.1s" begin="-0.85s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="162;130;98;122;154;162" dur="1.1s" begin="-0.85s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1103" y="148" width="12" height="34" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="34;70;48;90;58;34" dur="1.5s" begin="-1.02s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="148;112;134;92;124;148" dur="1.5s" begin="-1.02s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect><rect x="1124" y="168" width="12" height="14" rx="6" fill="url(#eqGrad)">
+        <animate attributeName="height" values="14;38;26;54;30;14" dur="1.8s" begin="-1.19s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="y" values="168;144;156;128;152;168" dur="1.8s" begin="-1.19s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.2;0.4;0.6;0.8;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </rect>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="258" rx="37" stroke="url(#edge)" stroke-width="2"/>
+  </g>
+</svg>
