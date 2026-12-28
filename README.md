@@ -16,7 +16,7 @@ Word-by-word lyrics on the MacBook Touch Bar.
 
 <div align="center">
   <a href="https://github.com/motionzlol/lyricelle">
-    <img src="assets/lyricelle.gif" alt="Lyricelle showing word-by-word lyrics on a MacBook Touch Bar" width="100%" />
+    <img src="assets/lyricelle-demo.gif" alt="Lyricelle showing word-by-word lyrics on a MacBook Touch Bar" width="100%" />
   </a>
 </div>
 
