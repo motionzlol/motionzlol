@@ -1,10 +1,11 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="max, rust developer — a Touch Bar style banner where the line 'i build fast apps in rust' fills in word by word" width="100%" />
+  <h1>max</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=1400&color=8e8e93&center=true&vCenter=true&width=520&lines=i+build+fast+apps+in+rust;currently+building+lyricelle" alt="i build fast apps in rust — currently building lyricelle" />
 </div>
 
 hey, i'm max. i write rust and spend most of my time on apps that feel fast to use. tiny binaries, instant startup, low memory, that sort of thing. if something feels sluggish i usually end up rewriting it.
 
-right now that's **lyricelle** — word by word lyrics on the macbook touch bar.
+right now that's **lyricelle**, word by word lyrics for the macbook touch bar.
 
 <div align="center">
   <a href="https://github.com/motionzlol/lyricelle">
