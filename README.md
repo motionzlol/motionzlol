@@ -18,6 +18,8 @@ it syncs to whatever you've got playing in spotify, apple music, or anything tha
 [![Download](https://img.shields.io/github/v/release/motionzlol/lyricelle?style=for-the-badge&label=download&color=ff375f&labelColor=1c1c1e)](https://github.com/motionzlol/lyricelle/releases/latest)
 [![Source](https://img.shields.io/badge/source-lyricelle-1c1c1e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/motionzlol/lyricelle)
 
+in 2025 i contributed to [ETS2LA](https://github.com/ETS2LA/ETS2LA), an open source interface and lane assist tool for euro truck simulator 2 and american truck simulator.
+
 when i'm not on that it's usually something performance related, or messing about at a low level to see what i can get away with. more soon.
 
 <div align="center">
