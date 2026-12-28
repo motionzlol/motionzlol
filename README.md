@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="max — i build fast apps in rust" width="100%" />
+  <img src="assets/banner.svg" alt="max, rust developer — a Touch Bar style banner where the line 'i build fast apps in rust' fills in word by word" width="100%" />
 </div>
 
 hey, i'm max. i write rust and spend most of my time on apps that feel fast to use. tiny binaries, instant startup, low memory, that sort of thing. if something feels sluggish i usually end up rewriting it.
